@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-stellar-xdr = { version = "22.1.0", features = ["base64"] }
+stellar-xdr = { version = "25.0.1", features = ["base64"] }
 rayon = { version = "1.5" }
 indicatif = { version = "0.17", features = ["rayon"] }
