@@ -19,4 +19,4 @@ clap = { version = "4.4", features = ["derive"] }
 base64 = "0.21"
 url = "2.4"
 anyhow = "1.0"
-stellar-xdr = "20.1"
+stellar-xdr = "25.0"
